@@ -10,24 +10,25 @@
 
 ## About
 
-BitFrost Studio is where [MrXMrQ](https://github.com/MrXMrQ) and [DunkleMelone](https://github.com/DunkleMelone) build games together. Most of what lives here is game development, with a side project now and then when an idea is too good to leave alone.
+BitFrost Studio is a small indie game dev studio by [MrXMrQ](https://github.com/MrXMrQ) and [DunkleMelone](https://github.com/DunkleMelone). We mostly make games, with the occasional side project in between.
 
 ---
 
 ## What we work with
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/unity/unity-original.svg" width="40" alt="Unity" title="Unity">
-<img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/csharp/csharp-original.svg" width="40" alt="C#" title="C#">
-<img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/git/git-original.svg" width="40" alt="Git" title="Git">
+<img src="assets/icons/unity.svg" width="48" alt="Unity" title="Unity">
+<img src="assets/icons/csharp.svg" width="48" alt="C#" title="C#">
+<img src="assets/icons/git.svg" width="48" alt="Git" title="Git">
 
 ---
 
-## How we work
+## Stats
 
-- `main` is protected, every change goes through a pull request
-- Each project has a README, a license and a short description
-- Work in progress lives on feature branches
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" alt="GitHub stats: commits, public repos, stars, members and top languages" width="100%">
+</picture>
 
 ---
 
-<p align="center"><sub>Font <a href="https://github.com/IdreesInc/Monocraft">Monocraft</a> (SIL Open Font License) · Icons from <a href="https://devicon.dev">Devicon</a> (MIT)</sub></p>
+<sub>Icons from <a href="https://devicon.dev">Devicon</a> (MIT). Font <a href="https://github.com/IdreesInc/Monocraft">Monocraft</a> (SIL Open Font License).</sub>
