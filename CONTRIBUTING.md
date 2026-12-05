@@ -6,12 +6,14 @@ BitFrost Studio is a small team of two, so these rules are mostly a reminder for
 
 ## Workflow
 
-1. Create a branch from `main`, named after what it does, e.g. `feature/inventory` or `fix/jump-height`
+1. Create a branch from `dev`, named after what it does, e.g. `feature/inventory` or `fix/jump-height`
 2. Commit in small steps with clear messages
-3. Open a pull request into `main` and fill in the template
+3. Open a pull request into `dev` and fill in the template
 4. The other person reviews and approves, then the pull request is merged
 
-`main` is protected. Nobody pushes to it directly.
+`dev` is the default branch, `main` is the release branch. To release, open a pull request from `dev` into `main`.
+
+`dev` and `main` are protected. Nobody pushes to them directly.
 
 ---
 
